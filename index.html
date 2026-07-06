@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L'Atelier de Linda</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+    header {
+      background-color: #f7e9e3;
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #a45c6b;
+    }
+    nav {
+      background-color: #a45c6b;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 3rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      background-color: #a45c6b;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #a45c6b;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 15px;
+    }
+    .btn:hover {
+      background-color: #8c4a58;
+    }
+    iframe {
+      border: none;
+      width: 100%;
+      height: 600px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>L'Atelier de Linda</h1>
+    <p>Des créations artisanales uniques pour embellir votre quotidien</p>
+  </header>
+
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#gallery">Galerie</a>
+    <a href="#instagram">Instagram</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>À propos</h2>
+    <p>Bienvenue dans l’univers de Linda, passionnée d’artisanat et de créations uniques. Chaque pièce est réalisée avec soin et amour, pour apporter une touche d’élégance et d’authenticité à votre quotidien.</p>
+  </section>
+
+  <section id="gallery">
+    <h2>Galerie</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/300x300?text=Création+1" alt="Création 1">
+      <img src="https://via.placeholder.com/300x300?text=Création+2" alt="Création 2">
+      <img src="https://via.placeholder.com/300x300?text=Création+3" alt="Création 3">
+    </div>
+  </section>
+
+  <section id="instagram">
+    <h2>Instagram</h2>
+    <p>Découvrez les dernières créations directement sur Instagram :</p>
+    <!-- Exemple avec SnapWidget (remplace l'URL par ton widget généré) -->
+    <iframe src="https://snapwidget.com/embed/123456" allowtransparency="true"></iframe>
+    <a class="btn" href="https://www.instagram.com/latelier_de_linda/" target="_blank">Voir le compte Instagram</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Pour toute commande ou information :</p>
+    <p>Email : <a href="mailto:contact@latelierdelinda.com">contact@latelierdelinda.com</a></p>
+    <p>WhatsApp : +216 00 000 000</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 L'Atelier de Linda - Tous droits réservés</p>
+  </footer>
+
+</body>
+</html>
